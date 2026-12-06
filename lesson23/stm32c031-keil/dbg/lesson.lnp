@@ -1,0 +1,9 @@
+--cpu Cortex-M0+
+".\dbg\main.o"
+".\dbg\bsp.o"
+".\dbg\system_stm32c0xx.o"
+".\dbg\startup_stm32c031xx.o"
+--strict --scatter "lesson.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\dbg\lesson.map" -o .\dbg\lesson.axf
